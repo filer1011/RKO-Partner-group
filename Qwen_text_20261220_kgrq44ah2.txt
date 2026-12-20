@@ -1,7 +1,0 @@
-prank-birthday/
-├── server.js          # Главный файл сервера
-├── package.json       # Настройки проекта
-├── .gitignore         # Что не грузить на GitHub
-├── fake.pdf           # Фейковый документ (обязательно!)
-└── public/
-    └── index.html     # Твой красивый сайт-форма
